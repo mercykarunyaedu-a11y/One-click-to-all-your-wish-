@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="OneClick Hub — a beautifully organized directory of useful official portals and trusted websites.">
+  <title>OneClick Hub — Your digital starting point</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page-glow glow-a"></div><div class="page-glow glow-b"></div>
+  <header class="header">
+    <a class="logo" href="#" aria-label="OneClick Hub home"><span class="logo-symbol">o</span><span>oneclick<span class="logo-muted">hub</span></span></a>
+    <nav class="nav"><a href="#explore">Explore</a><a href="#how">How it works</a><a href="#about">About</a></nav>
+    <div class="header-actions"><button class="theme-toggle" id="themeToggle" aria-label="Toggle color theme">☾</button><a class="header-cta" href="#explore">Explore links <span>↗</span></a><button class="mobile-menu" id="mobileMenu" aria-label="Open menu">☰</button></div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div>
+      <div class="hero-content">
+        <div class="hero-kicker"><span class="live-dot"></span> YOUR DIGITAL STARTING POINT</div>
+        <h1>One place.<br><span>Every destination.</span></h1>
+        <p class="hero-subtitle">Find the websites you need without the endless searching. Explore useful portals, services and trusted destinations — all organized in one simple hub.</p>
+        <div class="search-area">
+          <div class="search-box"><span class="search-symbol">⌕</span><input id="searchInput" type="search" placeholder="Search hospitals, travel, jobs, government..." autocomplete="off" aria-label="Search directory" aria-autocomplete="list" aria-controls="searchSuggestions"><kbd>SEARCH</kbd><button id="clearSearch" aria-label="Clear search">×</button></div>
+          <div class="suggestions-panel hidden" id="searchSuggestions" role="listbox" aria-label="Search suggestions"></div>
+        </div>
+        <div class="search-hint" id="searchHint">Start typing to see matching websites and categories.</div>
+        <div class="hero-foot"><span><b id="totalLinks">0</b> curated destinations</span><span class="foot-separator"></span><span><b id="totalCategories">0</b> categories</span><span class="foot-separator"></span><span>Made for easier discovery</span></div>
+      </div>
+      <div class="hero-decoration"><div class="float-card float-card-top"><span>✦</span><div><b>Discover faster</b><small>Useful links, organized</small></div></div><div class="float-card float-card-bottom"><span>↗</span><div><b>One click away</b><small>Opens the original website</small></div></div><div class="hero-glass"><div class="glass-top"><i></i><i></i><i></i></div><div class="glass-search">⌕ <span>Search anything...</span></div><div class="glass-grid"><i>🏥</i><i>✈️</i><i>🎓</i><i>🏦</i><i>🏭</i><i>🏨</i></div></div></div>
+    </section>
+
+    <section class="trust-row"><div><span class="trust-icon">↗</span><span><b>Direct access</b><small>Visit the original websites</small></span></div><div><span class="trust-icon">⌕</span><span><b>Easy discovery</b><small>Search across categories</small></span></div><div><span class="trust-icon">♡</span><span><b>Your shortcuts</b><small>Save favorites on this device</small></span></div></section>
+
+    <section class="directory" id="explore">
+      <div class="section-top"><div><div class="section-label">EXPLORE THE HUB</div><h2>What do you need today?</h2><p class="section-description">Choose a category or search for a specific service.</p></div><div class="directory-actions"><button class="tab active" data-mode="all">All websites <span id="allCount"></span></button><button class="tab" data-mode="favorites">Saved <span id="savedCount">0</span> ♡</button></div></div>
+      <div class="category-scroller" id="categoryFilters"></div>
+      <div class="list-toolbar"><div><span class="toolbar-title" id="listTitle">Popular destinations</span><span class="toolbar-sub" id="listSub">Explore useful links selected for you</span></div><select id="sortSelect" aria-label="Sort websites"><option value="popular">Recommended</option><option value="az">Name: A to Z</option></select></div>
+      <div class="link-grid" id="linkGrid"></div>
+      <div class="no-results hidden" id="noResults"><div>⌕</div><h3>Nothing found just yet</h3><p>Try a different keyword or category.</p><button id="resetFilters">Reset search</button></div>
+      <div class="directory-note"><span>ⓘ</span> OneClick Hub is an independent directory. Always check the destination domain and verify information on the original website.</div>
+    </section>
+
+    <section class="how-section" id="how"><div class="how-heading"><div class="section-label">SIMPLE BY DESIGN</div><h2>Find it. Click it. You're there.</h2><p>No accounts or complicated steps. Just a faster way to reach useful websites.</p></div><div class="steps"><article><span class="step-no">01</span><div class="step-icon">⌕</div><h3>Search or browse</h3><p>Look up a service or explore a category that matches what you need.</p></article><article><span class="step-no">02</span><div class="step-icon">↗</div><h3>Choose a destination</h3><p>Review the short description and select the website you want to visit.</p></article><article><span class="step-no">03</span><div class="step-icon">✦</div><h3>Open in a new tab</h3><p>The original website opens separately, so this directory stays ready for you.</p></article></div></section>
+
+    <section class="about-banner" id="about"><div class="about-mark">o</div><div><div class="section-label">A LITTLE ABOUT US</div><h2>The web, a little more organized.</h2><p>OneClick Hub brings useful destinations together in one independent directory. We help you find the right starting point — the services and websites are operated by their respective organizations.</p></div><a href="mailto:hello@oneclickhub.example?subject=OneClick%20Hub%20suggestion" class="suggest-link">Suggest a link ↗</a></section>
+  </main>
+  <footer><a class="logo footer-logo" href="#"><span class="logo-symbol">o</span><span>oneclick<span class="logo-muted">hub</span></span></a><span class="footer-copy">An independent directory for easier web discovery.</span><span class="copyright">© <span id="year"></span> OneClick Hub</span></footer>
+  <script src="links.js"></script><script src="script.js"></script>
+</body></html>
